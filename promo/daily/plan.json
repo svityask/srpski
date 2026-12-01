@@ -2431,7 +2431,7 @@
     "promo/daily/2026-11-07/18-quiz-2.jpg"
    ],
    "telegram_image": "promo/daily/2026-11-07/18-quiz-telegram.jpg",
-   "status": "pending",
+   "status": "published",
    "quiz": {
     "question": "Что значит «mala porcija»?",
     "options": [
@@ -2440,7 +2440,10 @@
      "маленькая порция"
     ],
     "correct": 2
-   }
+   },
+   "instagram_url": null,
+   "telegram_message_id": 173,
+   "published_at": "2026-12-01 18:01"
   },
   {
    "date": "2026-12-02",
