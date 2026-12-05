@@ -2610,7 +2610,7 @@
     "promo/daily/2026-11-09/18-quiz-2.jpg"
    ],
    "telegram_image": "promo/daily/2026-11-09/18-quiz-telegram.jpg",
-   "status": "pending",
+   "status": "published",
    "quiz": {
     "question": "Что значит «jabuke»?",
     "options": [
@@ -2619,7 +2619,10 @@
      "помидоры"
     ],
     "correct": 0
-   }
+   },
+   "instagram_url": null,
+   "telegram_message_id": 185,
+   "published_at": "2026-12-05 18:01"
   },
   {
    "date": "2026-12-06",
