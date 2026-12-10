@@ -2815,7 +2815,10 @@
     "promo/daily/2026-12-11/10-word-1.jpg"
    ],
    "telegram_image": "promo/daily/2026-12-11/10-word-1.jpg",
-   "status": "pending"
+   "status": "published",
+   "instagram_url": null,
+   "telegram_message_id": 199,
+   "published_at": "2026-12-10 10:01"
   },
   {
    "date": "2026-12-10",
