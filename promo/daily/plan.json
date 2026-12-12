@@ -2922,7 +2922,10 @@
     "promo/daily/2026-11-13/15-lesson-4.jpg"
    ],
    "telegram_image": "promo/daily/2026-11-13/15-lesson-telegram.jpg",
-   "status": "pending"
+   "status": "published",
+   "instagram_url": null,
+   "telegram_message_id": 206,
+   "published_at": "2026-12-12 18:01"
   },
   {
    "date": "2026-12-13",
