@@ -3068,7 +3068,7 @@
     "promo/daily/2026-11-15/18-quiz-2.jpg"
    ],
    "telegram_image": "promo/daily/2026-11-15/18-quiz-telegram.jpg",
-   "status": "pending",
+   "status": "published",
    "quiz": {
     "question": "Что значит «Ja ću ovo»?",
     "options": [
@@ -3077,7 +3077,10 @@
      "Я буду вот это"
     ],
     "correct": 2
-   }
+   },
+   "instagram_url": null,
+   "telegram_message_id": null,
+   "published_at": "2026-12-17 18:01"
   },
   {
    "date": "2026-12-18",
