@@ -3125,7 +3125,7 @@
     "promo/daily/2026-11-16/18-quiz-2.jpg"
    ],
    "telegram_image": "promo/daily/2026-11-16/18-quiz-telegram.jpg",
-   "status": "pending",
+   "status": "published",
    "quiz": {
     "question": "Как сказать по-сербски «У меня есть брат»?",
     "options": [
@@ -3134,7 +3134,10 @@
      "Imam brata"
     ],
     "correct": 2
-   }
+   },
+   "instagram_url": null,
+   "telegram_message_id": 218,
+   "published_at": "2026-12-19 18:01"
   },
   {
    "date": "2026-12-20",
