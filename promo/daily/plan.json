@@ -3239,7 +3239,7 @@
     "promo/daily/2026-11-18/18-quiz-2.jpg"
    ],
    "telegram_image": "promo/daily/2026-11-18/18-quiz-telegram.jpg",
-   "status": "pending",
+   "status": "published",
    "quiz": {
     "question": "Как сказать по-сербски «Кто последний?»?",
     "options": [
@@ -3248,7 +3248,10 @@
      "kirija"
     ],
     "correct": 1
-   }
+   },
+   "instagram_url": null,
+   "telegram_message_id": 226,
+   "published_at": "2026-12-23 18:01"
   },
   {
    "date": "2026-12-24",
