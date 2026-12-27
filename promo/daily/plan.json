@@ -3339,7 +3339,7 @@
     "promo/daily/2026-11-20/18-quiz-2.jpg"
    ],
    "telegram_image": "promo/daily/2026-11-20/18-quiz-telegram.jpg",
-   "status": "pending",
+   "status": "published",
    "quiz": {
     "question": "Как сказать по-сербски «Это мой друг»?",
     "options": [
@@ -3348,7 +3348,10 @@
      "Studiram"
     ],
     "correct": 1
-   }
+   },
+   "instagram_url": null,
+   "telegram_message_id": 233,
+   "published_at": "2026-12-27 18:01"
   },
   {
    "date": "2026-12-28",
