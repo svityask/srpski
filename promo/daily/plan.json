@@ -3453,7 +3453,7 @@
     "promo/daily/2026-11-22/18-quiz-2.jpg"
    ],
    "telegram_image": "promo/daily/2026-11-22/18-quiz-telegram.jpg",
-   "status": "pending",
+   "status": "published",
    "quiz": {
     "question": "Как сказать по-сербски «с молоком»?",
     "options": [
@@ -3462,7 +3462,10 @@
      "ćevapi"
     ],
     "correct": 1
-   }
+   },
+   "instagram_url": null,
+   "telegram_message_id": 241,
+   "published_at": "2026-12-31 18:01"
   },
   {
    "date": "2027-01-01",
